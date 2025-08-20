@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="cs">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Město RPG - Module</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="ui">
+  <div class="pill">Role:
+    <select id="role"><option value="civil">Civil</option><option value="police">Policista</option></select>
+  </div>
+  <div class="pill">Ve hře: <span id="status">OK</span></div>
+</div>
+<div id="hud"><div class="pill">💰 <span id="money">0</span></div></div>
+<div id="minimap"><canvas id="miniCanvas" width="160" height="160"></canvas></div>
+<div id="toast"></div>
+<div class="policeControls" id="policeControls">
+  <button id="btnSiren">Zapnout sirénu</button>
+  <label>Síra: <select id="sirenType"><option value="wail">Wail</option><option value="yelp">Yelp</option><option value="stomp">Stomp</option><option value="stop">Stop</option></select></label>
+  <button id="btnReveal">Odhalit světla</button>
+  <button id="btnSpike">Nasadit spike strip</button>
+  <button id="btnArrest">Zatknout</button>
+</div>
+<script type="module" src="script.module.js"></script>
+</body></html>
